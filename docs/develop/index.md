@@ -24,5 +24,6 @@ See `package.json` or `go.mod` files in subdirectories for details.
 - [Account Local Debugging](./account-local-debugging.md)
 - [Maintaining the Default Project](../../skills/xbuilder-default-project/SKILL.md)
 - [Writing and Reviewing Lesson Copy](../../skills/xbuilder-course-writing/SKILL.md)
+- [Writing and Reviewing Editor Copy](../../skills/xbuilder-editor-writing/SKILL.md)
 
 Sync the entire `skills/xbuilder-course-writing/` directory, including its references, into `goplus/xbuilder-courses` from a reviewed Builder commit. Record the source commit with the sync.
